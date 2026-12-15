@@ -301,11 +301,6 @@ export async function HomePageOverride() {
                       href={buildPostUrl('mediaDistribution', post.slug)}
                       className="block rounded-xl border border-[#e0d5e8] bg-white p-4 shadow-sm transition hover:border-[#da4848]/30 hover:shadow-md"
                     >
-                      <p className="text-[11px] text-[#5c4d6a]">
-                        {post.publishedAt
-                          ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-                          : '—'}
-                      </p>
                       <p className="mt-1 line-clamp-2 font-medium leading-snug text-[#1a0f24]">{post.title}</p>
                     </Link>
                   </li>
